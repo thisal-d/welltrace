@@ -1,0 +1,12 @@
+
+# FastAPI - Backend web framework for building REST APIs
+fastapi
+
+# Uvicorn - ASGI server that runs the FastAPI application
+uvicorn[standard]
+
+# PyMongo - Connects and communicates with MongoDB
+pymongo
+
+# Python-dotenv - Loads environment variables from .env files
+python-dotenv
